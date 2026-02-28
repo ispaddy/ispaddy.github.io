@@ -1,0 +1,24 @@
+baseURL = 'https://ispaddy.github.io/'
+languageCode = 'zh-tw'
+title = "Paddy's Blog"
+theme = 'PaperMod'
+paginate = 10
+
+[params]
+  defaultTheme = 'auto'
+  showShareButtons = true
+  showReadingTime = true
+  showPostNavLinks = true
+
+  [params.author]
+    name = 'Paddy'
+
+[menu]
+  [[menu.main]]
+    name = 'Posts'
+    url = '/posts/'
+    weight = 1
+  [[menu.main]]
+    name = 'About'
+    url = '/about/'
+    weight = 2
